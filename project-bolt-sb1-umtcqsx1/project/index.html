@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Health Surveillance - Community Health Monitoring System</title>
+    <meta name="description" content="Protecting rural Northeast India from water-borne disease outbreaks through AI-driven monitoring and early warning systems">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/micku7zu/vanilla-tilt.js@1.7.0/dist/vanilla-tilt.min.js"></script>
+    
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-icon">🏥</span>
+                    <span class="logo-text">Smart Health Surveillance</span>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#problem" class="nav-link">Problem</a></li>
+                    <li><a href="#background" class="nav-link">Background</a></li>
+                    <li><a href="#solution" class="nav-link">Solution</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="cta-button primary-3d" id="getStartedBtn">Get Started</button>
+                    <button class="mobile-menu-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="particles-bg" id="particles-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title text-3d-shadow">
+                        Smart Community Health Monitoring & Early Warning System
+                    </h1>
+                    <p class="hero-subtitle">
+                        Protecting rural Northeast India from water-borne disease outbreaks through AI-driven monitoring and real-time alerts.
+                    </p>
+                    <button class="hero-cta cta-button primary-3d" id="exploreSolutionBtn">
+                        Explore Solution
+                    </button>
+                </div>
+                
+                <div class="hero-visual" data-tilt>
+                    <div class="hero-illustration">
+                        <div class="illustration-element villagers">
+                            <div class="element-icon">👥</div>
+                            <span>Community</span>
+                        </div>
+                        <div class="connecting-line line-1"></div>
+                        <div class="illustration-element sensors">
+                            <div class="element-icon">📡</div>
+                            <span>IoT Sensors</span>
+                        </div>
+                        <div class="connecting-line line-2"></div>
+                        <div class="illustration-element dashboard">
+                            <div class="element-icon">📊</div>
+                            <span>AI Dashboard</span>
+                        </div>
+                        <div class="connecting-line line-3"></div>
+                        <div class="illustration-element doctor">
+                            <div class="element-icon">👨‍⚕️</div>
+                            <span>Health Officials</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section id="problem" class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">The Critical Problem</h2>
+                <p class="section-subtitle">Understanding the challenges facing rural Northeast India</p>
+            </div>
+            
+            <div class="problem-content">
+                <div class="problem-text">
+                    <p>Water-borne diseases like diarrhea, cholera, typhoid, and hepatitis A severely affect rural Northeast India due to contaminated water sources, poor sanitation infrastructure, and delayed emergency response systems. The remote terrain and lack of connectivity make real-time health monitoring nearly impossible.</p>
+                </div>
+                
+                <div class="problem-infographic">
+                    <div class="info-card tilt-card" data-step="1">
+                        <div class="card-icon">💧</div>
+                        <h3>Contaminated Water</h3>
+                        <p>Unsafe drinking water sources</p>
+                    </div>
+                    
+                    <div class="flowing-arrow arrow-1"></div>
+                    
+                    <div class="info-card tilt-card" data-step="2">
+                        <div class="card-icon">🦠</div>
+                        <h3>Disease Spread</h3>
+                        <p>Rapid community transmission</p>
+                    </div>
+                    
+                    <div class="flowing-arrow arrow-2"></div>
+                    
+                    <div class="info-card tilt-card" data-step="3">
+                        <div class="card-icon">⏰</div>
+                        <h3>Delayed Response</h3>
+                        <p>Late detection and treatment</p>
+                    </div>
+                    
+                    <div class="flowing-arrow arrow-3"></div>
+                    
+                    <div class="info-card tilt-card" data-step="4">
+                        <div class="card-icon">📈</div>
+                        <h3>Outbreak</h3>
+                        <p>Community health crisis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Section -->
+    <section id="background" class="background-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">Regional Context</h2>
+                <p class="section-subtitle">Understanding the geographic and demographic challenges</p>
+            </div>
+            
+            <div class="background-content">
+                <div class="background-info">
+                    <div class="info-grid">
+                        <div class="info-item pulse-card">
+                            <div class="info-icon">🌧️</div>
+                            <h3>Monsoon Impact</h3>
+                            <p>High disease prevalence during monsoon seasons due to flooding and water contamination</p>
+                        </div>
+                        
+                        <div class="info-item pulse-card">
+                            <div class="info-icon">🏔️</div>
+                            <h3>Tribal Communities</h3>
+                            <p>Remote tribal belts are most affected with limited access to healthcare infrastructure</p>
+                        </div>
+                        
+                        <div class="info-item pulse-card">
+                            <div class="info-icon">📡</div>
+                            <h3>Infrastructure Gap</h3>
+                            <p>Lack of real-time reporting systems and connectivity in remote areas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <div id="interactive-globe"></div>
+                    <div class="map-legend">
+                        <h4>Affected Regions</h4>
+                        <div class="legend-item">
+                            <span class="legend-marker high-risk"></span>
+                            <span>High Risk Areas</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker medium-risk"></span>
+                            <span>Medium Risk Areas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Overview -->
+    <section id="solution" class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">Comprehensive Solution</h2>
+                <p class="section-subtitle">AI-driven health surveillance system for early outbreak detection</p>
+            </div>
+            
+            <div class="solution-flow">
+                <div class="flow-card floating-card" data-step="1">
+                    <div class="card-icon">📱</div>
+                    <h3>Mobile Reporting</h3>
+                    <p>Community-based symptom reporting through multilingual mobile app</p>
+                </div>
+                
+                <div class="neon-arrow arrow-flow-1"></div>
+                
+                <div class="flow-card floating-card" data-step="2">
+                    <div class="card-icon">💧</div>
+                    <h3>IoT Monitoring</h3>
+                    <p>Real-time water quality sensors and testing kit integration</p>
+                </div>
+                
+                <div class="neon-arrow arrow-flow-2"></div>
+                
+                <div class="flow-card floating-card" data-step="3">
+                    <div class="card-icon">🤖</div>
+                    <h3>AI Analysis</h3>
+                    <p>Machine learning algorithms predict outbreak patterns and risks</p>
+                </div>
+                
+                <div class="neon-arrow arrow-flow-3"></div>
+                
+                <div class="flow-card floating-card" data-step="4">
+                    <div class="card-icon">📊</div>
+                    <h3>Smart Dashboard</h3>
+                    <p>Real-time monitoring interface for health officials and administrators</p>
+                </div>
+                
+                <div class="neon-arrow arrow-flow-4"></div>
+                
+                <div class="flow-card floating-card" data-step="5">
+                    <div class="card-icon">🚨</div>
+                    <h3>Alert System</h3>
+                    <p>Instant notifications and preventive action recommendations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">Key Features</h2>
+                <p class="section-subtitle">Comprehensive tools for health surveillance and outbreak prevention</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card flip-card" data-feature="mobile">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="feature-icon rotating-icon">📱</div>
+                            <h3>Mobile App</h3>
+                            <p>User-friendly reporting interface</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Mobile Features</h4>
+                            <ul>
+                                <li>Symptom reporting</li>
+                                <li>Photo documentation</li>
+                                <li>GPS location tagging</li>
+                                <li>Offline functionality</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card flip-card" data-feature="ai">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="feature-icon rotating-icon">🤖</div>
+                            <h3>AI Predictions</h3>
+                            <p>Machine learning outbreak forecasting</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>AI Capabilities</h4>
+                            <ul>
+                                <li>Pattern recognition</li>
+                                <li>Risk assessment</li>
+                                <li>Predictive modeling</li>
+                                <li>Real-time analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card flip-card" data-feature="monitoring">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="feature-icon rotating-icon">💧</div>
+                            <h3>Water Monitoring</h3>
+                            <p>IoT sensors for water quality tracking</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Monitoring Features</h4>
+                            <ul>
+                                <li>pH level tracking</li>
+                                <li>Bacteria detection</li>
+                                <li>Chemical analysis</li>
+                                <li>Temperature monitoring</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card flip-card" data-feature="alerts">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="feature-icon rotating-icon">🔔</div>
+                            <h3>Smart Alerts</h3>
+                            <p>Real-time notification system</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Alert Types</h4>
+                            <ul>
+                                <li>Outbreak warnings</li>
+                                <li>Water quality alerts</li>
+                                <li>Health advisories</li>
+                                <li>Emergency notifications</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card flip-card" data-feature="multilingual">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="feature-icon rotating-icon">🌍</div>
+                            <h3>Multilingual</h3>
+                            <p>Local language support</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Supported Languages</h4>
+                            <ul>
+                                <li>Assamese</li>
+                                <li>Bengali</li>
+                                <li>Hindi</li>
+                                <li>English</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card flip-card" data-feature="dashboard">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="feature-icon rotating-icon">📊</div>
+                            <h3>Analytics Dashboard</h3>
+                            <p>Comprehensive data visualization</p>
+                        </div>
+                        <div class="card-back">
+                            <h4>Dashboard Features</h4>
+                            <ul>
+                                <li>Real-time metrics</li>
+                                <li>Historical trends</li>
+                                <li>Geographic mapping</li>
+                                <li>Custom reports</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="workflow-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">How It Works</h2>
+                <p class="section-subtitle">Step-by-step process for early outbreak detection and response</p>
+            </div>
+            
+            <div class="workflow-steps">
+                <div class="step-tile slide-in-tile" data-step="1">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Community Reports</h3>
+                        <p>Villagers report symptoms through mobile app or local health workers</p>
+                    </div>
+                </div>
+                
+                <div class="glowing-pipe pipe-1"></div>
+                
+                <div class="step-tile slide-in-tile" data-step="2">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Data Collection</h3>
+                        <p>App collects symptoms, location, and environmental data automatically</p>
+                    </div>
+                </div>
+                
+                <div class="glowing-pipe pipe-2"></div>
+                
+                <div class="step-tile slide-in-tile" data-step="3">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>AI Analysis</h3>
+                        <p>Machine learning algorithms analyze patterns and predict outbreak probability</p>
+                    </div>
+                </div>
+                
+                <div class="glowing-pipe pipe-3"></div>
+                
+                <div class="step-tile slide-in-tile" data-step="4">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Alert Generation</h3>
+                        <p>System sends real-time alerts to health officials and community leaders</p>
+                    </div>
+                </div>
+                
+                <div class="glowing-pipe pipe-4"></div>
+                
+                <div class="step-tile slide-in-tile" data-step="5">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Preventive Action</h3>
+                        <p>Health teams deploy resources and implement containment measures</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">Expected Impact</h2>
+                <p class="section-subtitle">Transforming community health outcomes through technology</p>
+            </div>
+            
+            <div class="impact-comparison">
+                <div class="comparison-slider" id="comparisonSlider">
+                    <div class="before-after">
+                        <div class="scenario before-scenario">
+                            <h3>Before Implementation</h3>
+                            <div class="scenario-stats">
+                                <div class="stat-item bounce-icon">
+                                    <div class="stat-icon">⚠️</div>
+                                    <div class="stat-text">
+                                        <span class="stat-number">72hrs</span>
+                                        <span class="stat-label">Average detection time</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item bounce-icon">
+                                    <div class="stat-icon">😷</div>
+                                    <div class="stat-text">
+                                        <span class="stat-number">40%</span>
+                                        <span class="stat-label">Infection rate</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item bounce-icon">
+                                    <div class="stat-icon">💰</div>
+                                    <div class="stat-text">
+                                        <span class="stat-number">₹50L</span>
+                                        <span class="stat-label">Treatment costs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="scenario after-scenario">
+                            <h3>After Implementation</h3>
+                            <div class="scenario-stats">
+                                <div class="stat-item bounce-icon">
+                                    <div class="stat-icon">⚡</div>
+                                    <div class="stat-text">
+                                        <span class="stat-number">4hrs</span>
+                                        <span class="stat-label">Early detection time</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item bounce-icon">
+                                    <div class="stat-icon">✅</div>
+                                    <div class="stat-text">
+                                        <span class="stat-number">85%</span>
+                                        <span class="stat-label">Prevention success</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item bounce-icon">
+                                    <div class="stat-icon">💡</div>
+                                    <div class="stat-text">
+                                        <span class="stat-number">₹5L</span>
+                                        <span class="stat-label">Prevention costs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="impact-benefits">
+                <div class="benefit-item hover-lift">
+                    <div class="benefit-icon">💖</div>
+                    <h4>Saves Lives</h4>
+                    <p>Early detection prevents fatalities and reduces hospitalization rates</p>
+                </div>
+                
+                <div class="benefit-item hover-lift">
+                    <div class="benefit-icon">🤝</div>
+                    <h4>Empowers Communities</h4>
+                    <p>Local participation in health monitoring and disease prevention</p>
+                </div>
+                
+                <div class="benefit-item hover-lift">
+                    <div class="benefit-icon">🏥</div>
+                    <h4>Strengthens Infrastructure</h4>
+                    <p>Builds robust health surveillance and response systems</p>
+                </div>
+                
+                <div class="benefit-item hover-lift">
+                    <div class="benefit-icon">📉</div>
+                    <h4>Reduces Economic Loss</h4>
+                    <p>Prevention is 10x more cost-effective than outbreak treatment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="floating-particles" id="ctaParticles"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title text-3d-shadow">Join the Mission to Build Healthy Communities</h2>
+                <p class="cta-subtitle">Together, we can prevent disease outbreaks and save lives through smart technology</p>
+                
+                <div class="cta-buttons">
+                    <button class="cta-button primary-3d glow-edge" id="tryDemoBtn">
+                        Try Demo
+                    </button>
+                    <button class="cta-button secondary-3d glow-edge" id="partnerBtn">
+                        Partner with Us
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-3d-shadow">Get in Touch</h2>
+                <p class="section-subtitle">Ready to implement smart health surveillance in your region?</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item hover-lift">
+                        <div class="contact-icon">📧</div>
+                        <h4>Email Us</h4>
+                        <p>contact@smarthealth.in</p>
+                    </div>
+                    
+                    <div class="contact-item hover-lift">
+                        <div class="contact-icon">📞</div>
+                        <h4>Call Us</h4>
+                        <p>+91-98765-43210</p>
+                    </div>
+                    
+                    <div class="contact-item hover-lift">
+                        <div class="contact-icon">📍</div>
+                        <h4>Visit Us</h4>
+                        <p>Guwahati, Assam, India</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="organization" name="organization" placeholder="Organization">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button primary-3d">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏥</span>
+                        <span class="logo-text">Smart Health Surveillance</span>
+                    </div>
+                    <p>Protecting communities through intelligent health monitoring and early outbreak detection.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="flip-link">Home</a></li>
+                        <li><a href="#problem" class="flip-link">Problem</a></li>
+                        <li><a href="#solution" class="flip-link">Solution</a></li>
+                        <li><a href="#features" class="flip-link">Features</a></li>
+                        <li><a href="#contact" class="flip-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-details">
+                        <p>📧 contact@smarthealth.in</p>
+                        <p>📞 +91-98765-43210</p>
+                        <p>📍 Guwahati, Assam, India</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-sphere" data-platform="twitter">
+                            <span>🐦</span>
+                        </a>
+                        <a href="#" class="social-sphere" data-platform="linkedin">
+                            <span>💼</span>
+                        </a>
+                        <a href="#" class="social-sphere" data-platform="youtube">
+                            <span>📺</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smart Health Surveillance. All rights reserved. | Building healthier communities through technology.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/three-effects.js"></script>
+</body>
+</html>
